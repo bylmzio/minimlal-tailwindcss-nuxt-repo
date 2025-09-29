@@ -1,0 +1,29 @@
+{
+  "name": "test-demo",
+  "version": "0.3.0",
+  "private": true,
+  "scripts": {
+    "build": "nuxt prepare && nuxt build"
+  },
+  "devDependencies": {
+    "@nuxt/devtools-kit": "^2.6.2",
+    "@shopware/cms-base-layer": "^1.5.0",
+    "@shopware/composables": "^1.9.1",
+    "@shopware/nuxt-module": "^1.4.1",
+    "@types/node": "22.18.6",
+    "@vueuse/nuxt": "^13.9.0",
+    "nuxt": "^4.0.1",
+    "prettier": "^3.6.2",
+    "prettier-plugin-tailwindcss": "^0.6.14",
+    "typescript": "^5.9.2",
+    "vue": "^3.5.18",
+    "vue-tsc": "^3.0.7"
+  },
+  "engines": {
+    "node": "^18.17.x || ^20.x || ^22.x"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.13",
+    "tailwindcss": "^4.1.13"
+  }
+}
